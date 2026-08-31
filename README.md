@@ -32,7 +32,6 @@ This project works with the Book-Crossing dataset and demonstrates a complete bi
 ```text
 .
 ├── big_data_book_recommendation.ipynb
-├── Books.csv
 ├── Ratings.csv
 ├── Users.csv
 ├── README.md
@@ -42,13 +41,17 @@ This project works with the Book-Crossing dataset and demonstrates a complete bi
 
 ## Dataset
 
-The notebook uses the following files:
+The notebook uses the Book-Crossing dataset and expects the following files:
 
 - `Books.csv`
 - `Ratings.csv`
 - `Users.csv`
 
-These files are included for reproducibility of the submitted coursework. The notebook expects the CSV files to be located in the repository root.
+`Ratings.csv` and `Users.csv` are included in this repository. Due to GitHub's file-size limit for web uploads, `Books.csv` is not included.
+
+To run the notebook, download the original Book-Crossing dataset and place `Books.csv` in the repository root alongside `Ratings.csv` and `Users.csv`.
+
+The notebook expects all three CSV files to be available in the repository root.
 
 ## Model
 
